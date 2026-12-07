@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "research_snapshot": "September 20, 2026 files; copied without transformation",
+  "generated_at": "2026-11-11",
+  "files": {
+    "account_mapping_reconstructed.csv": {
+      "sha256": "96009ea637515a2038d095e481808f46c2bf988f185d05d17a2cca3973f74c10",
+      "size_bytes": 3435
+    },
+    "corj60_mmc_panel.csv": {
+      "sha256": "08422ebb2ca7886e49a6abc5923c58c3842343e5d6f64bcde1f0f81e487ada0a",
+      "size_bytes": 579576
+    },
+    "leaderboard_current.csv": {
+      "sha256": "7b6712c0a41308f420d153533013a3a16cdad93e5cbc1af584cbde981d335741",
+      "size_bytes": 9730
+    }
+  },
+  "original_drive_ids": {
+    "corj60_mmc_panel.csv": "1ir96oJv6Nf-zEKRbZk_ZYGvgvp4WmHM2",
+    "leaderboard_current.csv": "1Jyqx8sl3pDLqwdtPzHK_49-6DV-zpCYP",
+    "historical_model_scores.csv": "1yF82N9vmi9Pk5dROj0czL79OJTtGI6iI"
+  },
+  "historical_raw_file": {
+    "size_bytes": 1153884846,
+    "included": false,
+    "status": "Drive-accessible but exceeds 256MB connector download limit; not independently hashed"
+  },
+  "account_map_status": "reconstructed from model names and prior published turnover, not independently verified against Numerai account ownership"
+}
