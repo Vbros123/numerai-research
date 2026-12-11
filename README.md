@@ -4,13 +4,13 @@ The complete original November 12, 2026 snapshot is in `archive/Numerai_Rajam_Re
 
 ---
 
-# Numerai historical-contributor study: transparent replication package
+## Historical-contributor study
 
 **Study:** *Dynamic Marginal Contribution in Decentralized Quantitative Research*  
 **Snapshot:** original leaderboard and historical panel files modified 20 September 2026, recovered from user-provided Drive folder on 11 November 2026.  
 **Status:** the descriptive statistics and proposed permutation tests reproduce from the locked **processed** data. This is **not yet** a full acquisition-to-outputs replication from the 1.15 GB historical raw export, and the account ownership crosswalk has not been verified against the platform's owner data.
 
-## Reproduce every included number
+## Reproduce the results
 
 ```bash
 python -m pip install -r requirements-lock.txt
